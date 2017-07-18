@@ -1,5 +1,0 @@
-### [Home](Home.md)
-### [Download](Download.md)
-### [Integration](Integration.md)
-### [Anwenden](Anwenden.md)
-### [Upgrade](Upgrade.md)
