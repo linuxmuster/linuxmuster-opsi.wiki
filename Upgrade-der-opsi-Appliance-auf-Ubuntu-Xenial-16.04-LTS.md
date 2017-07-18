@@ -1,4 +1,4 @@
-Ein Upgrade der opsi-Appliance von 14.04 (Trusty) auf 16.04 (Xenial) kann so durchgeführt werden:
+Ein Upgrade der auf Ubuntu 14.04 (Trusty) basierenden opsi-Appliance auf 16.04 (Xenial) kann so durchgeführt werden:
 
 - Im ersten Schritt erstellt man einen Snapshot der opsi-VM. Falls das Upgrade aus irgendeinem Grund fehlschlägt, kann man einfach wieder zum funktionierenden Zustand zurückgehen.
 
