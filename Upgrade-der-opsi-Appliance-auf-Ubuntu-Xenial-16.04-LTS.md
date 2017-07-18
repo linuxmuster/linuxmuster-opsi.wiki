@@ -1,6 +1,6 @@
 Ein Upgrade der opsi-Appliance von 14.04 (Trusty) auf 16.04 (Xenial) kann so durchgeführt werden:
 
-- Im ersten Schritt erstellt man einen Snapshot des Systems. Falls das Upgrade aus irgendeinem Grund fehlschlägt, kann man einfach wieder zum funktionierenden Zustand zurückgehen.
+- Im ersten Schritt erstellt man einen Snapshot der opsi-VM. Falls das Upgrade aus irgendeinem Grund fehlschlägt, kann man einfach wieder zum funktionierenden Zustand zurückgehen.
 
 - Danach bringt man das System auf den neuesten Paketstand:  
 ``# apt-get update && apt-get -y dist-upgrade``
@@ -19,13 +19,13 @@ Ein Upgrade der opsi-Appliance von 14.04 (Trusty) auf 16.04 (Xenial) kann so dur
 ``# apt-get update && apt-get -y dist-upgrade``  
 Abfragen während des Upgrades bezüglich Konfigurationsdateien beantwortet man immer mit der Standardantwort [ENTER], um die aktuelle Version beizubehalten.
 
-- Während das Upgrade auf der opsi-Appliance läuft, bringt man den Server auch gleich auf den neuesten Stand.
+- Während das Upgrade auf der opsi-Appliance läuft, bringt man am Besten den Server auch gleich auf den neuesten Stand.
 
 - Nach dem Upgrade ist es immer eine gute Idee mit dem Befehl  
 ``# apt-get autoremove``  
 obsolet gewordene Pakete (z. Bsp. alte Kernel) zu entfernen.
 
-- Ist das Upgrade fehlerfrei durchgelaufen, muss man die opsi-Appliance neu starten.
+- Ist das Upgrade fehlerfrei durchgelaufen, muss die opsi-Appliance neu gestartet werden.
 
 - Abschließend muss auf dem **Server** noch der Befehl  
 ``# linuxmuster-opsi --setup --password=<opsi-root-Passwort>``  
