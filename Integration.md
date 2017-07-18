@@ -1,6 +1,6 @@
-## Integration der Appliance
+## Integration der opsi-Appliance
 
-Erste Schritte auf der opsi-Appliance nach dem Start:
+### Erste Schritte auf dem opsi-System
 - Nach dem ersten Start als _root_ auf der Konsole einloggen.
 - Netzwerkeinstellungen anpassen mit dem Befehl  
 ``# linuxmuster-opsi --network``
@@ -15,12 +15,16 @@ Erste Schritte auf der opsi-Appliance nach dem Start:
 ``# linuxmuster-opsi --network --interface=ens3  --opsiip=10.16.1.2 --netmask=255.240.0.0 --gateway=10.16.1.254 --nameserver=10.16.1.1``  
 - Die Passwörter für die administrativen Benutzer _root_ und _opsiadmin_ sollten auch gleich nach dem ersten Start geändert werden:  
 ``# linuxmuster-opsi --password``
-- Der Befehl fragt die Passwörter für beide Benutzer ab. Sie müssen jeweils zur Bestätigung zweimal eingegeben werden.  
+- Der Befehl fragt die Passwörter für beide Benutzer ab. Sie müssen jeweils zur Bestätigung zweimal eingegeben werden.
+- Wenn die Netzwerkverbindung steht, sollte noch ein Upgrade durchgeführt werden:  
+``# apt update && apt -y dist-upgrade``
+- Zur Verbesserung der Performanz empfiehlt es sich außerdem die [VirtualBox-Gasterweiterungen](http://wiki.ubuntuusers.de/VirtualBox/Installation#Gast-Erweiterungen) bzw. die [VMware-Tools](http://wiki.ubuntuusers.de/VMware/Tools) zu installieren. Auf KVM-basierten Systemen entfällt dieser Schritt, da der Linuxkernel die benötigten Treiber schon mit an Bord hat.
 
-Schließlich auf dem Server durchzuführen:
+### Abschluss auf dem Server
 - Die endgültige Integration des opsi-Systems in **linuxmuster.net** muss auf dem Server als Benutzer _root_ mit dem Befehl  
-``# linuxmuster-opsi --setup --first``  
+``# linuxmuster-opsi --setup --first --opsiip=10.16.1.2``  
 abgeschlossen werden.
+- Die IP-Adresse muss ggf. angepasst werden.
 - Nachdem das opsi-root-Passwort eingegeben wurde, wird eine passwortlose SSH-Verbindung vom Server zum opsi-System eingerichtet.
 - Zusätzlich wird der Domänenname konfiguriert und Zertifikate erstellt.
 - Danach kann **opsi** genutzt werden.
