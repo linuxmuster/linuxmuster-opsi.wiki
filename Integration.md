@@ -17,7 +17,7 @@ Erste Schritte auf der opsi-Appliance nach dem Start:
 ``# linuxmuster-opsi --password``
 - Der Befehl fragt die Passwörter für beide Benutzer ab. Sie müssen jeweils zur Bestätigung zweimal eingegeben werden.  
 
-Danach auf dem Server durchzuführen:
+Schließlich auf dem Server durchzuführen:
 - Die endgültige Integration des opsi-Systems in **linuxmuster.net** muss auf dem Server als Benutzer _root_ mit dem Befehl  
 ``# linuxmuster-opsi --setup --first``  
 abgeschlossen werden.
