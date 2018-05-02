@@ -14,8 +14,8 @@
 - Alternativ lassen sich alle Parameter auch auf der Kommandozeile übergeben:  
 ``# linuxmuster-opsi --network --interface=ens3  --opsiip=10.16.1.2 --netmask=255.240.0.0 --gateway=10.16.1.254 --nameserver=10.16.1.1``  
 - Die Passwörter für die administrativen Benutzer _root_ und _opsiadmin_ sollten auch gleich nach dem ersten Start geändert werden:  
-``# linuxmuster-opsi --password``
-- Der Befehl fragt die Passwörter für beide Benutzer ab. Sie müssen jeweils zur Bestätigung zweimal eingegeben werden.
+``# linuxmuster-opsi --password=<password>``
+- Wenn kein Wert übergeben wird fragt der Befehl ein Passwort für beide Benutzer ab. Es muss zur Bestätigung zweimal eingegeben werden.
 - Wenn die Netzwerkverbindung steht, sollte noch ein Upgrade durchgeführt werden:  
 ``# apt update && apt -y dist-upgrade``
 - Zur Verbesserung der Performanz empfiehlt es sich außerdem die [VirtualBox-Gasterweiterungen](http://wiki.ubuntuusers.de/VirtualBox/Installation#Gast-Erweiterungen) bzw. die [VMware-Tools](http://wiki.ubuntuusers.de/VMware/Tools) zu installieren. Auf KVM-basierten Systemen entfällt dieser Schritt, da der Linuxkernel die benötigten Treiber schon mit an Bord hat.
