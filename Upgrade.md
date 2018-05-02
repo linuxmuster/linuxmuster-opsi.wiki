@@ -17,6 +17,9 @@
 - In _/etc/apt/sources.list.d/opsi.list_ muss _14.04_ gegen _16.04_ ausgetauscht werden:  
 ``# sed -i 's|14.04|16.04|g' /etc/apt/sources.list.d/opsi.list``
 
+- Den aktualisierten Opsi-Repository-Key benötigt man auch noch:  
+``# wget http://download.opensuse.org/repositories/home:/uibmz:/opsi:/opsi40/xUbuntu_16.04/Release.key -O - | apt-key add -``  
+
 - Nun startet man das Upgrade mit den bekannten Befehlen:  
 ``# apt-get update && apt-get -y dist-upgrade``  
 Abfragen während des Upgrades bezüglich Konfigurationsdateien beantwortet man immer mit der Standardantwort [ENTER], um die aktuelle Version beizubehalten.
